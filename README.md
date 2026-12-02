@@ -1,2 +1,4 @@
+
+
 # Git Merge Conflict Practical
-This line was changed in feature2.
+# This line includes changes from main and feature2.
